@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSON List Tool</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>JSON List Tool</h1>
+      <p class="subhead">
+        Paste JSON (an array), click Run, and this will render it in Output.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2 id="myH2">Paste JSON</h2>
+
+        <form id="jsonForm" action="#">
+          <label for="jsonInput">JSON Input</label>
+          <textarea
+            rows="6"
+            cols="40"
+            name="jsonInput"
+            id="jsonInput"
+            placeholder='Example: ["apple","banana","cherry"]'
+          >
+            ["apple", "banana", "cherry"]
+          </textarea>
+          <button type="submit" id="submit">Run</button>
+        </form>
+
+        <p id="error" class="error" aria-live="polite"></p>
+      </section>
+
+      <section class="card">
+        <h2>Output</h2>
+        <div id="output"></div>
+      </section>
+    </main>
+    <footer>Copyright Oliver Marroquin 2026</footer>
+  </body>
+</html>
